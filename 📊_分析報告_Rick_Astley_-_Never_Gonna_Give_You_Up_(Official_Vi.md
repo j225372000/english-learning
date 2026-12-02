@@ -1,49 +1,39 @@
-好的，這是一份針對您提供的Rick Astley歌曲《Never Gonna Give You Up》歌詞內容所製作的知識筆記：
+# 知識筆記：Rick Astley - Never Gonna Give You Up
+
+## 一、 基本資訊
+* **標題：** Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)
+* **創作者/演唱者：** Rick Astley（瑞克·艾斯里）
+* **素材性質：** 流行音樂歌詞內容（網路知名迷因「Rickrolling」之核心素材）
 
 ---
 
-**知識筆記：Rick Astley - Never Gonna Give You Up (內容分析)**
-
-**1. 基本資訊**
-    *   **歌曲名稱：** Never Gonna Give You Up
-    *   **演唱藝人：** Rick Astley
-    *   **歌曲類型：** 流行 (Pop), 藍眼靈魂樂 (Blue-eyed Soul)
-    *   **素材來源：** 歌詞內容 (Official Video 4K Remaster版本)
-
-**2. 歌詞主題分析**
-
-本歌曲的歌詞核心圍繞著對愛人堅定不移的承諾、忠誠與不懈的付出。
-
-*   **2.1 開場宣言 (Verse 1 & 2):**
-    *   歌曲開頭即確立了對關係的認真態度：「We're no strangers to love」、「A full commitment's what I'm thinking of」。
-    *   強調了這份愛的獨特性與真誠：「You wouldn't get this from any other guy」。
-    *   描繪了一種長期且心照不宣的情感連結：「We've known each other for so long」、「Your heart's been aching but you're too shy to say it」、「Inside we both know what's been going」。
-    *   暗示了雙方對這份關係的共識與進入下一步的準備：「We know the game and we're gonna play it」。
-
-*   **2.2 核心承諾與誓言 (Chorus):**
-    *   副歌是歌曲的精髓，重複而有力地列出了多項「永不」做的行為，構築了一個完全可靠、值得信賴的形象：
-        *   "Never gonna give you up" (永不放棄你)
-        *   "Never gonna let you down" (永不讓你失望)
-        *   "Never gonna run around and desert you" (永不背棄或遺棄你)
-        *   "Never gonna make you cry" (永不讓你哭泣)
-        *   "Never gonna say goodbye" (永不說再見)
-        *   "Never gonna tell a lie and hurt you" (永不說謊傷害你)
-    *   這些承諾共同傳達了「無條件的愛」、「絕對的忠誠」和「長久的守護」。
-
-*   **2.3 情感表達 (Pre-Chorus):**
-    *   歌詞中穿插著表達心意的渴望：「I just wanna tell you how I'm feeling」、「Gotta make you understand」，展現了坦誠溝通的意願。
-
-**3. 語氣與情感基調**
-
-*   **積極正面：** 歌詞充滿了樂觀、自信和積極的情緒。
-*   **堅定不移：** 透過重複的「Never gonna...」，傳達出對關係和愛人堅定不移的決心。
-*   **安全感與信任：** 內容旨在建立一種讓對方感到安全、被愛和信任的關係基礎。
-
-**4. 關鍵信息總結**
-
-《Never Gonna Give You Up》的歌詞是對一段戀情所做的最高級別的承諾宣言，保證了完全的奉獻、忠誠、保護和永不放棄的愛。它描繪了一位願意全身心投入、永不背叛或傷害愛人的形象。
-
-**5. 關鍵詞**
-承諾 (Commitment)、忠誠 (Loyalty)、愛 (Love)、永不放棄 (Never Give Up)、信任 (Trust)、堅定 (Steadfast)、保護 (Protection)。
+## 二、 核心主旨與情感
+本曲為一首關於**承諾、忠誠與深情告白**的流行情歌。歌詞表達了對戀人堅定不移的愛意與守護，承諾永遠不會背叛、傷害或離開對方。
 
 ---
+
+## 三、 結構與重點歌詞解析
+
+### 1. 序曲與心意表白
+* **核心意涵：** 雙方對愛並不陌生，彼此心照不宣。主唱強調自己追求的是毫無保留的承諾，並急切想表達真實感受。
+* **代表句：** 
+  > *「A full commitment's what I'm thinking of」*（我所考慮的是毫無保留的承諾）
+  > *「I just wanna tell you how I'm feeling / Gotta make you understand」*（我只想告訴你我的感受，必須讓你明白）
+
+### 2. 核心副歌（承諾與誓言）
+* **核心意涵：** 全曲最具標誌性的段落，連續做出六大堅定承諾，強調愛與守護的永恆性。
+* **四大核心承諾：**
+  * 絕不放棄你（Never gonna give you up）
+  * 絕不讓你失望（Never gonna let you down）
+  * 絕不四處游蕩拋棄你（Never gonna run around and desert you）
+  * 絕不讓你哭泣、說再見或說謊傷害你（Never gonna make you cry / say goodbye / tell a lie and hurt you）
+
+### 3. 第二主段（默契與心境）
+* **核心意涵：** 暗示雙方相識已久，彼此心意相通（心裡明白發生了什麼），雖然帶有羞澀，但雙方都準備好坦然面對這段關係（遊戲）。
+* **代表句：**
+  > *「We've known each other for so long / Your heart's been aching but you're too shy to say it」*（我們認識很久了，你的心在痛，只是你太害羞而說不出口）
+
+---
+
+## 四、 延伸背景與文化價值
+* **流行文化影響：** 雖然本質是一首 1980 年代的經典流行情歌，但在網際網路文化中，此曲因「瑞克搖（Rickrolling）」迷因現象而聞名全球——即透過超連結誤導使用者觀看此音樂錄影帶，成為網路上最具代表性的惡作劇與迷因之一。
