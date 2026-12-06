@@ -2,41 +2,41 @@
 
 ## 一、 基本資訊
 * **標題：** Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)
-* **創作者/演唱者：** Rick Astley (瑞克·艾斯利)
-* **內容性質：** 流行音樂歌詞（經典網路迷因「Rickrolling」之原始素材）
+* **創作者/演唱者：** Rick Astley（瑞克·艾斯里）
+* **素材性質：** 經典流行音樂歌曲歌詞（知名網路迷因「Rickrolling」之核心素材）
 
 ---
 
-## 二、 核心主旨與情感
-本歌曲主要表達對戀人的**堅定承諾**、**忠誠**與**深情**。歌詞透過反覆強調「永不放棄、永不讓人失望、永不離棄」等誓言，展現出對感情的全力投入與保護。
+## 二、 核心內容摘要（歌詞主題）
+這是一首關於**承諾、忠誠與深情告白**的流行情歌。歌詞表達了對戀人堅定不移的愛與保護，強調彼此對這段關係的默契與投入。
 
 ---
 
-## 三、 歌詞結構與重點句型
+## 三、 重點歌詞結構拆解
 
 ### 1. 前言與心意表白
-* **核心意涵：** 雙方對彼此的心意與遊戲規則心知肚明，歌手渴望向對方坦白真實感受。
-* **關鍵句：**
-  * *"A full commitment's what I'm thinking of"*（我所想的是全心全意的承諾）
-  * *"I just wanna tell you how I'm feeling / Gotta make you understand"*（我只想告訴你我的感受 / 必須讓你明白）
+* **核心意涵：** 雙方對愛並不陌生，彼此心知肚明。歌手展現出全面投入的態度，並強調這種真誠是無可取代的。
+* **代表句：** 
+  > *“A full commitment's what I'm thinking of”*（我所想的是全心全意的承諾）
+  > *“I just wanna tell you how I'm feeling, Gotta make you understand”*（我只想告訴你我的感受，必須讓你明白）
 
-### 2. 副歌（核心誓言）—— 經典標誌段落
-* **核心意涵：** 對戀人做出六大永恆保證，為全曲最具辨識度的段落。
+### 2. 核心副歌（全曲最著名之承諾）
+* **核心意涵：** 對戀人做出六大永恆保證，展現無條件的支持與不離不棄。
 * **六大承諾：**
-  1. **Never gonna give you up**（絕不放棄你）
-  2. **Never gonna let you down**（絕不讓你失望）
-  3. **Never gonna run around and desert you**（絕不四處遊蕩而遺棄你）
-  4. **Never gonna make you cry**（絕不讓你哭泣）
-  5. **Never gonna say goodbye**（絕不說再見）
-  6. **Never gonna tell a lie and hurt you**（絕不說謊傷害你）
+  1. 絕不放棄你 (`Never gonna give you up`)
+  2. 絕不讓你失望 (`Never gonna let you down`)
+  3. 絕不四處游蕩而拋棄你 (`Never gonna run around and desert you`)
+  4. 絕不讓你哭泣 (`Never gonna make you cry`)
+  5. 絕不說再見 (`Never gonna say goodbye`)
+  6. 絕不說謊傷害你 (`Never gonna tell a lie and hurt you`)
 
-### 3. 橋段（Bridge）
-* **核心意涵：** 點出雙方相識已久，雖然害羞但彼此心照不宣，準備好迎接這場愛情的挑戰。
-* **關鍵句：**
-  * *"Your heart's been aching but you're too shy to say it"*（你的心一直在痛，卻害羞得說不出口）
-  * *"We know the game and we're gonna play it"*（我們都懂這個遊戲，而我們將一同參與）
+### 3. 彼此的默契與心境
+* **核心意涵：** 兩人相識已久，雖然一方可能因害羞而將心意藏在心底，但彼此心照不宣，都準備好迎接這場情感的互動。
+* **代表句：** 
+  > *“Your heart's been aching but you're too shy to say it”*（你的心在痛，但你太害羞而說不出口）
+  > *“Inside we both know what's been going, We know the game and we're gonna play it”*（彼此內心都心知肚明，我們懂這個遊戲，而我們決定參與）
 
 ---
 
-## 四、 補充備註（研究助理觀點）
-* 此素材不僅是一首 1980 年代的流行金曲，在當代網路文化中更具有極高的歷史與迷因（Meme）價值（即「瑞克搖 / Rickroll」現象），象徵著一種跨越時代的惡作劇與文化符號。
+## 四、 延伸備註（文化脈絡）
+* 本曲歌詞所對應的音樂錄影帶與旋律，在網際網路文化中被廣泛應用於 **「瑞克搖」（Rickrolling）** 迷因，即透過各種誘騙連結引誘網友點擊觀看此音樂影片，已成為全球最具代表性的網路迷因之一。
