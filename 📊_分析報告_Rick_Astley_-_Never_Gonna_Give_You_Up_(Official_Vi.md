@@ -1,42 +1,46 @@
+收到！以下是為您整理的**《Never Gonna Give You Up》**歌曲內容知識筆記，結構已依據專業研究助理的標準進行分類與提煉。
+
+---
+
 # 知識筆記：Rick Astley - Never Gonna Give You Up
 
-## 一、 基本資訊
-* **標題：** Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)
-* **創作者/演唱者：** Rick Astley（瑞克·艾斯里）
-* **素材性質：** 經典流行音樂歌曲歌詞（知名網路迷因「Rickrolling」之核心素材）
+## 一、 基本資料
+* **演出者：** Rick Astley（瑞克·艾斯里）
+* **作品版本：** 官方音樂錄影帶 4K 畫質修復版（Official Video 4K Remaster）
+* **作品性質：** 流行音樂歌詞內容
 
 ---
 
-## 二、 核心內容摘要（歌詞主題）
-這是一首關於**承諾、忠誠與深情告白**的流行情歌。歌詞表達了對戀人堅定不移的愛與保護，強調彼此對這段關係的默契與投入。
+## 二、 核心主題與情感
+* **主題：** 承諾、忠誠、對感情的堅定告白。
+* **情感基調：** 熱情、正面、堅決且帶有安撫與保證的意味。
+* **核心意象：** 歌手向心儀對象表達「絕不背叛、絕不放棄」的強烈意願，強調彼此對這段關係（遊戲/默契）的認知與投入。
 
 ---
 
-## 三、 重點歌詞結構拆解
+## 三、 歌詞結構與重點句意分析
 
-### 1. 前言與心意表白
-* **核心意涵：** 雙方對愛並不陌生，彼此心知肚明。歌手展現出全面投入的態度，並強調這種真誠是無可取代的。
-* **代表句：** 
-  > *“A full commitment's what I'm thinking of”*（我所想的是全心全意的承諾）
-  > *“I just wanna tell you how I'm feeling, Gotta make you understand”*（我只想告訴你我的感受，必須讓你明白）
+本歌曲採用典型的流行樂結構（主歌、導歌、副歌、橋段），其核心精神集中在副歌的「六大保證」：
 
-### 2. 核心副歌（全曲最著名之承諾）
-* **核心意涵：** 對戀人做出六大永恆保證，展現無條件的支持與不離不棄。
-* **六大承諾：**
-  1. 絕不放棄你 (`Never gonna give you up`)
-  2. 絕不讓你失望 (`Never gonna let you down`)
-  3. 絕不四處游蕩而拋棄你 (`Never gonna run around and desert you`)
-  4. 絕不讓你哭泣 (`Never gonna make you cry`)
-  5. 絕不說再見 (`Never gonna say goodbye`)
-  6. 絕不說謊傷害你 (`Never gonna tell a lie and hurt you`)
+1. **主歌一（背景與心意確立）：**
+   * 強調雙方對愛並不陌生，彼此心知肚明。
+   * 表達全心投入的態度，並直接向對方坦白自己的真實感受。
 
-### 3. 彼此的默契與心境
-* **核心意涵：** 兩人相識已久，雖然一方可能因害羞而將心意藏在心底，但彼此心照不宣，都準備好迎接這場情感的互動。
-* **代表句：** 
-  > *“Your heart's been aching but you're too shy to say it”*（你的心在痛，但你太害羞而說不出口）
-  > *“Inside we both know what's been going, We know the game and we're gonna play it”*（彼此內心都心知肚明，我們懂這個遊戲，而我們決定參與）
+2. **經典副歌（六大承諾）：**
+   這是整首歌曲最具辨識度的核心段落，明確做出以下承諾：
+   * **Never gonna give you up**（絕不放棄你）
+   * **Never gonna let you down**（絕不讓你失望）
+   * **Never gonna run around and desert you**（絕不四處遊蕩而拋棄你）
+   * **Never gonna make you cry**（絕不讓你哭泣）
+   * **Never gonna say goodbye**（絕不說再見）
+   * **Never gonna tell a lie and hurt you**（絕不說謊傷害你）
+
+3. **主歌二（深化默契）：**
+   * 點出兩人認識已久，暗示對方雖然害羞但內心渴望愛情。
+   * 強調雙方都清楚目前的狀況（"We know the game and we're gonna play it"），展現雙向奔赴的默契。
 
 ---
 
-## 四、 延伸備註（文化脈絡）
-* 本曲歌詞所對應的音樂錄影帶與旋律，在網際網路文化中被廣泛應用於 **「瑞克搖」（Rickrolling）** 迷因，即透過各種誘騙連結引誘網友點擊觀看此音樂影片，已成為全球最具代表性的網路迷因之一。
+## 四、 筆記摘要與文化備註
+* **關鍵字：** 承諾、忠誠、愛情、80年代流行樂。
+* **研究助理註記：** 此素材為知名網路迷因（Rickrolling）的核心音訊/歌詞內容。在流行文化中，這首歌常被用於趣味性地「欺騙」受眾點擊，但從純文本歌詞本身來看，是一首標準且深情的 80 年代流行情歌。
