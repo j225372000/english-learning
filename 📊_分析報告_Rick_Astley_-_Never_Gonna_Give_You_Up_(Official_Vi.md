@@ -1,46 +1,44 @@
-收到！以下是為您整理的**《Never Gonna Give You Up》**歌曲內容知識筆記，結構已依據專業研究助理的標準進行分類與提煉。
-
----
-
 # 知識筆記：Rick Astley - Never Gonna Give You Up
 
-## 一、 基本資料
-* **演出者：** Rick Astley（瑞克·艾斯里）
-* **作品版本：** 官方音樂錄影帶 4K 畫質修復版（Official Video 4K Remaster）
-* **作品性質：** 流行音樂歌詞內容
+## 一、 基本資訊
+* **標題：** Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)
+* **創作者/演唱者：** Rick Astley
+* **作品性質：** 流行音樂歌詞／歌曲內容
 
 ---
 
 ## 二、 核心主題與情感
-* **主題：** 承諾、忠誠、對感情的堅定告白。
-* **情感基調：** 熱情、正面、堅決且帶有安撫與保證的意味。
-* **核心意象：** 歌手向心儀對象表達「絕不背叛、絕不放棄」的強烈意願，強調彼此對這段關係（遊戲/默契）的認知與投入。
+* **主題：** 承諾、忠誠、深情告白與對愛情的堅定。
+* **情感基調：** 熱情、正面、堅決且充滿對伴侶的保證。
 
 ---
 
-## 三、 歌詞結構與重點句意分析
+## 三、 歌曲結構與重點歌詞解析
 
-本歌曲採用典型的流行樂結構（主歌、導歌、副歌、橋段），其核心精神集中在副歌的「六大保證」：
+### 1. 導言與心意表白
+* **主要意涵：** 雙方對愛情的遊戲規則心知肚明，男主角表達出全心投入的意願，並急切地想讓對方明白自己的真實感受。
+* **代表歌詞：**
+  > *"We're no strangers to love, You know the rules and so do I"*
+  > *"I just wanna tell you how I'm feeling, Gotta make you understand"*
 
-1. **主歌一（背景與心意確立）：**
-   * 強調雙方對愛並不陌生，彼此心知肚明。
-   * 表達全心投入的態度，並直接向對方坦白自己的真實感受。
+### 2. 核心副歌（承諾宣言）
+* **主要意涵：** 本曲最具標誌性的核心段落，做出六大永恆承諾，強調絕對不會背叛或傷害對方。
+* **六大承諾：**
+  1. 絕不放棄你 (*Never gonna give you up*)
+  2. 絕不讓你失望 (*Never gonna let you down*)
+  3. 絕不四處游蕩拋棄你 (*Never gonna run around and desert you*)
+  4. 絕不惹你哭泣 (*Never gonna make you cry*)
+  5. 絕不說再見 (*Never gonna say goodbye*)
+  6. 絕不說謊傷害你 (*Never gonna tell a lie and hurt you*)
 
-2. **經典副歌（六大承諾）：**
-   這是整首歌曲最具辨識度的核心段落，明確做出以下承諾：
-   * **Never gonna give you up**（絕不放棄你）
-   * **Never gonna let you down**（絕不讓你失望）
-   * **Never gonna run around and desert you**（絕不四處遊蕩而拋棄你）
-   * **Never gonna make you cry**（絕不讓你哭泣）
-   * **Never gonna say goodbye**（絕不說再見）
-   * **Never gonna tell a lie and hurt you**（絕不說謊傷害你）
-
-3. **主歌二（深化默契）：**
-   * 點出兩人認識已久，暗示對方雖然害羞但內心渴望愛情。
-   * 強調雙方都清楚目前的狀況（"We know the game and we're gonna play it"），展現雙向奔赴的默契。
+### 3. 第二段與橋段（默契與心靈相通）
+* **主要意涵：** 兩人相識已久，彼此心意相通，雖然一方可能害羞而未說出口，但雙方都清楚這段關係的走向，並準備好面對。
+* **代表歌詞：**
+  > *"We've known each other for so long, Your heart's been aching but you're too shy to say it"*
+  > *"Inside we both know what's been going, We know the game and we're gonna play it"*
 
 ---
 
-## 四、 筆記摘要與文化備註
-* **關鍵字：** 承諾、忠誠、愛情、80年代流行樂。
-* **研究助理註記：** 此素材為知名網路迷因（Rickrolling）的核心音訊/歌詞內容。在流行文化中，這首歌常被用於趣味性地「欺騙」受眾點擊，但從純文本歌詞本身來看，是一首標準且深情的 80 年代流行情歌。
+## 四、 研究助理總結筆記
+* **文學/藝術價值：** 歌詞結構緊湊，重複的副歌強化了洗腦效果與承諾的份量。
+* **文化影響：** 作為八零年代經典流行樂，其歌詞展現了直白而強烈的安全感傳遞，在當代流行文化中亦常被賦予迷因（Meme）等趣味性延伸意義。
