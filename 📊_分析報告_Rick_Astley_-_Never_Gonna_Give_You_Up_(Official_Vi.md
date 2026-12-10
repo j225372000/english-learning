@@ -1,39 +1,41 @@
 # 知識筆記：Rick Astley - Never Gonna Give You Up
 
-## 一、 基本資料
-* **演出者**：Rick Astley (瑞克·艾斯利)
-* **作品名稱**：Never Gonna Give You Up (官方音樂錄影帶 4K 數位修復版)
-* **素材性質**：流行音樂歌詞
+## 一、 基本資訊
+* **標題：** Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)
+* **創作者/演唱者：** Rick Astley (瑞克·艾斯利)
+* **主題內容：** 經典流行歌曲歌詞紀錄（網路迷因「Rickrolling」之核心素材）
 
 ---
 
-## 二、 核心主旨與情感
-本曲為 1980 年代經典流行舞曲，歌詞主要表達對戀人的堅定承諾、深情告白，以及永不背棄的誓言。整體氛圍積極、輕快且充滿深情。
+## 二、 核心歌詞結構分析
+
+本首歌結構緊湊，透過重複的承諾與堅定的情感表達，營造出強烈的記憶點。主要可分為以下幾個區塊：
+
+### 1. 導言與心意表白 (Verse / Pre-Chorus)
+* **主題：** 強調雙方對愛情的理解與認真態度。
+* **關鍵句：** 
+  * 「We're no strangers to love / You know the rules and so do I」（我們對愛情並不陌生，妳懂規矩，我也是）
+  * 「A full commitment's what I'm thinking of」（我所期望的是全心全意的承諾）
+
+### 2. 核心副歌 (Chorus) —— 標誌性承諾
+這是整首歌曲最具辨識度與傳唱度的段落，包含了對戀人永不背棄的六大保證：
+* **Never gonna give you up**（絕不放棄妳）
+* **Never gonna let you down**（絕不讓妳失望）
+* **Never gonna run around and desert you**（絕不四處亂跑而拋棄妳）
+* **Never gonna make you cry**（絕不讓妳哭泣）
+* **Never gonna say goodbye**（絕不說再見）
+* **Never gonna tell a lie and hurt you**（絕不說謊傷害妳）
+
+### 3. 第二段主歌 (Second Verse)
+* **主題：** 描述雙方相識已久、彼此心照不宣的情感默契。
+* **關鍵句：** 
+  * 「We've known each other for so long / Your heart's been aching but you're too shy to say it」（我們認識很久了，妳心裡難受卻害羞說出口）
+  * 「Inside we both know what's been going / We know the game and we're gonna play it」（彼此心裡都明白發生了什麼，我們懂這遊戲並準備好參與）
 
 ---
 
-## 三、 歌詞結構與重點句型
+## 三、 研究助理重點摘要 (Key Takeaways)
 
-### 1. 前言與心意表白 (Verse)
-* 雙方對愛並不陌生，且深知遊戲規則。
-* 歌手表達了全心全意的投入，強調這種承諾是獨一無二的。
-* **目的**：向對方坦白真實感受，讓對方理解自己的心意。
-
-### 2. 核心副歌 (Chorus) —— 永恆的承諾
-副歌部分為整首歌最具代表性的核心誓言，透過六個「絕不」（Never gonna）排比句展現忠誠：
-* **絕不放棄你**（Never gonna give you up）
-* **絕不讓你失望**（Never gonna let you down）
-* **絕不四處遊蕩而遺棄你**（Never gonna run around and desert you）
-* **絕不惹你哭泣**（Never gonna make you cry）
-* **絕不說再見**（Never gonna say goodbye）
-* **絕不说謊傷害你**（Never gonna tell a lie and hurt you）
-
-### 3. 雙方默契 (Bridge)
-* 雙方相識已久，彼此心知肚明。
-* 儘管一方可能感到害羞或心痛，但雙方都清楚這場「愛的遊戲」並準備好一同參與。
-
----
-
-## 四、 筆記摘要與文化意涵
-* **關鍵承諾**：專一、信任、陪伴與保護。
-* **流行文化影響**：此曲在網際網路文化中具有極高的知名度，常被用作「瑞克搖」（Rickrolling）網路迷因的素材。
+1. **情感基調：** 歌詞充滿正面、忠誠、堅定且直白的愛情表白，展現出強烈的安全感與承諾。
+2. **語意重複性：** 透過副歌的大量重複（Repetition），強化了洗腦效果，這也是該曲在流行音樂史上極具記憶點，並成為網路迷因（Rickrolling）的重要因素。
+3. **文化價值：** 結合現代 4K 畫質修復版本，這首 1980 年代的經典流行樂不僅是音樂作品，更已成為網際網路流行文化的重要標誌。
