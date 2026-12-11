@@ -1,41 +1,42 @@
 # 知識筆記：Rick Astley - Never Gonna Give You Up
 
-## 一、 基本資訊
-* **標題：** Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)
-* **創作者/演唱者：** Rick Astley (瑞克·艾斯利)
-* **主題內容：** 經典流行歌曲歌詞紀錄（網路迷因「Rickrolling」之核心素材）
+## 一、 基本資料
+* **演出者**：Rick Astley（瑞克·艾斯利）
+* **作品名稱**：Never Gonna Give You Up (Official Video) (4K Remaster)
+* **作品性質**：流行音樂歌詞／經典網路迷因（Rickrolling）素材
 
 ---
 
-## 二、 核心歌詞結構分析
-
-本首歌結構緊湊，透過重複的承諾與堅定的情感表達，營造出強烈的記憶點。主要可分為以下幾個區塊：
-
-### 1. 導言與心意表白 (Verse / Pre-Chorus)
-* **主題：** 強調雙方對愛情的理解與認真態度。
-* **關鍵句：** 
-  * 「We're no strangers to love / You know the rules and so do I」（我們對愛情並不陌生，妳懂規矩，我也是）
-  * 「A full commitment's what I'm thinking of」（我所期望的是全心全意的承諾）
-
-### 2. 核心副歌 (Chorus) —— 標誌性承諾
-這是整首歌曲最具辨識度與傳唱度的段落，包含了對戀人永不背棄的六大保證：
-* **Never gonna give you up**（絕不放棄妳）
-* **Never gonna let you down**（絕不讓妳失望）
-* **Never gonna run around and desert you**（絕不四處亂跑而拋棄妳）
-* **Never gonna make you cry**（絕不讓妳哭泣）
-* **Never gonna say goodbye**（絕不說再見）
-* **Never gonna tell a lie and hurt you**（絕不說謊傷害妳）
-
-### 3. 第二段主歌 (Second Verse)
-* **主題：** 描述雙方相識已久、彼此心照不宣的情感默契。
-* **關鍵句：** 
-  * 「We've known each other for so long / Your heart's been aching but you're too shy to say it」（我們認識很久了，妳心裡難受卻害羞說出口）
-  * 「Inside we both know what's been going / We know the game and we're gonna play it」（彼此心裡都明白發生了什麼，我們懂這遊戲並準備好參與）
+## 二、 核心主旨與情感
+本曲為一首關於**承諾、忠誠與深情告白**的流行情歌。歌詞表達了對戀人堅定不移的支持與愛意，強調雙方對彼此的了解以及共同經營感情的決心。
 
 ---
 
-## 三、 研究助理重點摘要 (Key Takeaways)
+## 三、 歌詞結構與重點句摘錄
 
-1. **情感基調：** 歌詞充滿正面、忠誠、堅定且直白的愛情表白，展現出強烈的安全感與承諾。
-2. **語意重複性：** 透過副歌的大量重複（Repetition），強化了洗腦效果，這也是該曲在流行音樂史上極具記憶點，並成為網路迷因（Rickrolling）的重要因素。
-3. **文化價值：** 結合現代 4K 畫質修復版本，這首 1980 年代的經典流行樂不僅是音樂作品，更已成為網際網路流行文化的重要標誌。
+### 1. 前言與心意表白
+* **核心意涵**：雙方對愛並不陌生，主唱表達了全面的承諾，並渴望讓對方明白自己的真實感受。
+* **關鍵句**：
+  * *"A full commitment's what I'm thinking of"*（我所想的是全心全意的承諾）
+  * *"I just wanna tell you how I'm feeling / Gotta make you understand"*（我只想告訴你我的感受 / 一定要讓你明白）
+
+### 2. 招牌副歌（核心承諾）
+* **核心意涵**：全曲最知名的經典誓言，保證永遠不離不棄、不傷害對方。
+* **關鍵句（永恆承諾六部曲）**：
+  * **Never gonna give you up**（絕不放棄你）
+  * **Never gonna let you down**（絕不讓你失望）
+  * **Never gonna run around and desert you**（絕不四處遊蕩而拋棄你）
+  * **Never gonna make you cry**（絕不讓你哭泣）
+  * **Never gonna say goodbye**（絕不說再見）
+  * **Never gonna tell a lie and hurt you**（絕不說謊傷害你）
+
+### 3. 第二段與橋段（互相了解與默契）
+* **核心意涵**：兩人相識已久，雖然害羞但彼此心知肚明，準備好一同參與這場愛情的「遊戲」。
+* **關鍵句**：
+  * *"We've known each other for so long"*（我們認識很久了）
+  * *"Inside we both know what's been going / We know the game and we're gonna play it"*（彼此內心都清楚發生了什麼 / 我們知道這場遊戲並將繼續玩下去）
+
+---
+
+## 四、 補充備註
+* 此曲在流行文化中具有極高地位，特別是作為網路惡作劇「瑞克搖（Rickrolling）」的核心音樂，廣為全球網民所知。本次素材版本為 4K 修復版官方音樂錄影帶。
