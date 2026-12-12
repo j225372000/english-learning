@@ -1,42 +1,40 @@
 # 知識筆記：Rick Astley - Never Gonna Give You Up
 
-## 一、 基本資料
-* **演出者**：Rick Astley（瑞克·艾斯利）
-* **作品名稱**：Never Gonna Give You Up (Official Video) (4K Remaster)
-* **作品性質**：流行音樂歌詞／經典網路迷因（Rickrolling）素材
+## 一、 基本資訊
+* **標題：** Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)
+* **創作者/演唱者：** Rick Astley（瑞克·艾斯里）
+* **素材性質：** 經典流行音樂歌詞（網路迷因「Rickrolling」之核心素材）
 
 ---
 
-## 二、 核心主旨與情感
-本曲為一首關於**承諾、忠誠與深情告白**的流行情歌。歌詞表達了對戀人堅定不移的支持與愛意，強調雙方對彼此的了解以及共同經營感情的決心。
+## 二、 核心內容摘要
+本素材為 1980 年代經典流行金曲〈Never Gonna Give You Up〉的完整歌詞。歌曲以輕快的節奏與深情、堅定的承諾為主題，表達對愛人的忠誠與不離不棄。
 
 ---
 
-## 三、 歌詞結構與重點句摘錄
+## 三、 重點歌詞結構與意涵
 
 ### 1. 前言與心意表白
-* **核心意涵**：雙方對愛並不陌生，主唱表達了全面的承諾，並渴望讓對方明白自己的真實感受。
-* **關鍵句**：
-  * *"A full commitment's what I'm thinking of"*（我所想的是全心全意的承諾）
-  * *"I just wanna tell you how I'm feeling / Gotta make you understand"*（我只想告訴你我的感受 / 一定要讓你明白）
+* **核心意象：** 雙方對愛並不陌生，彼此心照不宣。
+* **代表句：** 
+  * 「A full commitment's what I'm thinking of」（我所想的是全心全意的承諾）
+  * 「I just wanna tell you how I'm feeling / Gotta make you understand」（我只想告訴你我的感受，必須讓你明白）
 
-### 2. 招牌副歌（核心承諾）
-* **核心意涵**：全曲最知名的經典誓言，保證永遠不離不棄、不傷害對方。
-* **關鍵句（永恆承諾六部曲）**：
-  * **Never gonna give you up**（絕不放棄你）
-  * **Never gonna let you down**（絕不讓你失望）
-  * **Never gonna run around and desert you**（絕不四處遊蕩而拋棄你）
-  * **Never gonna make you cry**（絕不讓你哭泣）
-  * **Never gonna say goodbye**（絕不說再見）
-  * **Never gonna tell a lie and hurt you**（絕不說謊傷害你）
+### 2. 核心副歌（承諾與誓言）
+本曲最具識別度的副歌部分，對愛人做出六大堅定保證：
+* **Never gonna give you up**（絕不放棄你）
+* **Never gonna let you down**（絕不讓你失望）
+* **Never gonna run around and desert you**（絕不四處遊蕩並拋棄你）
+* **Never gonna make you cry**（絕不讓你哭泣）
+* **Never gonna say goodbye**（絕不說再見）
+* **Never gonna tell a lie and hurt you**（絕不說謊傷害你）
 
-### 3. 第二段與橋段（互相了解與默契）
-* **核心意涵**：兩人相識已久，雖然害羞但彼此心知肚明，準備好一同參與這場愛情的「遊戲」。
-* **關鍵句**：
-  * *"We've known each other for so long"*（我們認識很久了）
-  * *"Inside we both know what's been going / We know the game and we're gonna play it"*（彼此內心都清楚發生了什麼 / 我們知道這場遊戲並將繼續玩下去）
+### 3. 主歌發展（默契與理解）
+* **核心意象：** 兩人相識已久，雖然害羞但彼此心知肚明，準備好迎接這場「愛情遊戲」。
+* **代表句：** 「Your heart's been aching but you're too shy to say it / Inside we both know what's been going」（你的心在痛，卻害羞得說不出口；但我們內心都清楚發生了什麼）
 
 ---
 
-## 四、 補充備註
-* 此曲在流行文化中具有極高地位，特別是作為網路惡作劇「瑞克搖（Rickrolling）」的核心音樂，廣為全球網民所知。本次素材版本為 4K 修復版官方音樂錄影帶。
+## 四、 文化脈絡與補充筆記
+* **流行文化影響：** 此曲在網際網路文化中被廣泛應用為「Rickrolling」（瑞克搖）迷因的惡作劇素材（即以各種引人入勝的標題誘使網友點擊此音樂連結）。
+* **技術規格：** 官方音樂錄影帶經過 4K 畫質數位修復（4K Remaster），持續在數位平台上擁有極高的點閱率與迷因指標地位。
