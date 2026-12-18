@@ -1,35 +1,31 @@
 # 知識筆記：Rick Astley - Never Gonna Give You Up
 
-## 一、 基本資訊
-* **曲名：** Never Gonna Give You Up
-* **演唱者：** 瑞克·艾斯里 (Rick Astley)
-* **版本：** 官方音樂錄影帶 4K 數位修復版 (Official Video 4K Remaster)
-* **類型：** 流行音樂歌詞內容
+## 一、 基本資料
+* **演出者**：Rick Astley（瑞克·艾斯里）
+* **作品名稱**：Never Gonna Give You Up (Official Video) (4K Remaster)
+* **內容性質**：經典流行歌曲歌詞
 
 ---
 
-## 二、 核心主旨與情感
-本曲表達了堅定的承諾、忠誠與深情。歌詞描述歌者對心儀對象的堅定心意，承諾將全力以赴維繫這段關係，絕不背叛、傷害或離棄對方。
+## 二、 核心意涵與主題
+這是一首關於**承諾、忠誠與深情告白**的流行情歌。歌曲表達了主角對心儀對象堅定不移的情感，承諾將給予全心全意的愛護與陪伴。
 
 ---
 
-## 三、 結構與重點段落解析
+## 三、 核心歌詞與承諾（金句摘錄）
+副歌部分為整首歌曲的核心精神，確立了對伴侶永不背叛的誓言：
 
-### 1. 第一段：心意表白與核心承諾
-* **情境：** 雙方對彼此並不陌生，且深諳愛情的規則。歌者強調自己追求的是全面的承諾，這是其他人無法給予的。
-* **核心承諾（副歌重現）：**
-  * 決不放棄你 (Never gonna give you up)
-  * 決不讓你失望 (Never gonna let you down)
-  * 決不四處遊蕩而遺棄你 (Never gonna run around and desert you)
-  * 決不弄哭你 (Never gonna make you cry)
-  * 決不說再見 (Never gonna say goodbye)
-  * 決不說謊傷害你 (Never gonna tell a lie and hurt you)
-
-### 2. 第二段：心領神會與默契
-* **情境：** 兩人相識已久，雖然一方內心渴望卻害羞不敢說出口，但彼此心裡都明白狀況如何，也決定一同參與這場「愛情的遊戲」。
+> **"Never gonna give you up"**（絕不放棄你）
+> **"Never gonna let you down"**（絕不讓你失望）
+> **"Never gonna run around and desert you"**（絕不四處遊蕩而拋棄你）
+> **"Never gonna make you cry"**（絕不讓你流淚）
+> **"Never gonna say goodbye"**（絕不說再見）
+> **"Never gonna tell a lie and hurt you"**（絕不說謊傷害你）
 
 ---
 
-## 四、 關鍵金句（重覆強調之核心歌詞）
-> *"Never gonna give you up, never gonna let you down..."*  
-> （永不放棄你，永不讓你失望……）
+## 四、 歌曲結構與情境脈絡
+1. **主歌一（情誼基礎）**：雙方對彼此並不陌生，彼此心照不宣，強調這是一份全心全意的投入，是其他人都無法給予的真摯情感。
+2. **主歌二（默契與理解）**：指出雙方認識已久，雖然對方可能因為害羞而將心事藏在心裡，但彼此心知肚明這場「愛的遊戲」該如何進行。
+3. **副歌（核心承諾）**：重複強調永不放棄、永不離棄的堅定立場。
+4. **尾聲與合唱**：透過多次反覆的副歌與和聲（Ooh, give you up），強化情感的張力與洗腦的旋律記憶點。
