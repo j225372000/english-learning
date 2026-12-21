@@ -1,34 +1,47 @@
+這是一份基於您提供的素材內容所製作的結構化知識筆記：
+
+---
+
 # 知識筆記：Rick Astley - Never Gonna Give You Up
 
 ## 一、 基本資訊
-* **曲名**：Never Gonna Give You Up
-* **演唱者**：Rick Astley
-* **版本**：Official Video (4K Remaster)
+* **演出者**：Rick Astley
+* **作品名稱**：Never Gonna Give You Up (Official Video) (4K Remaster)
+* **素材性質**：流行音樂歌詞
 
 ---
 
 ## 二、 核心主旨與情感
-本曲為流行情歌，表達對戀人堅定不移的承諾、忠誠與深情。歌詞強調雙方對彼此心意的默契，以及永不背叛、傷害對方的決心。
+本曲主要表達對愛人的堅定承諾、忠誠與深情。歌詞強調主角對於這段感情的全心投入，並向對方保證永遠不會做出傷害、背叛或離開對方的行為。
 
 ---
 
-## 三、 歌詞結構與重點句型
+## 三、 歌詞結構與重點摘要
 
-### 1. 核心誓言（副歌 Chorus）
-這是全曲最具辨識度與核心精神的段落，反覆強調對伴侶的六大承諾：
-* **Never gonna give you up**（決不放棄你）
-* **Never gonna let you down**（決不讓你失望）
-* **Never gonna run around and desert you**（決不四處遊蕩而拋棄你）
-* **Never gonna make you cry**（決不讓你哭泣）
-* **Never gonna say goodbye**（決不說再見）
-* **Never gonna tell a lie and hurt you**（決不說謊傷害你）
+### 1. 第一段主歌 (Verse 1)
+* **核心意涵**：建立雙方對愛情的共識與規則。
+* **重點句型**：
+  * 雙方對愛情並不陌生，且深知規則。
+  * 主角追求的是全面的承諾，這是其他人無法給予的。
 
-### 2. 情感鋪陳（主歌 Verse）
-* **互相了解**：雙方認識已久（"We've known each other for so long"）。
-* **心領神會**：彼此都明白對方的心意與局促不安（"Your heart's been aching but you're too shy to say it"）。
-* **坦誠相對**：歌手表達了內心的真實感受，並希望能讓對方完全理解（"I just wanna tell you how I'm feeling / Gotta make you understand"）。
+### 2. 副歌 (Chorus) —— 核心承諾
+* **核心意涵**：對伴侶做出永不離棄的六大保證。
+* **四大核心承諾**：
+  1. **Never gonna give you up**（絕不放棄你）
+  2. **Never gonna let you down**（絕不讓你失望）
+  3. **Never gonna run around and desert you**（絕不四處遊蕩而拋棄你）
+  4. **Never gonna make you cry**（絕不讓你哭泣）
+  5. **Never gonna say goodbye**（絕不說再見）
+  6. **Never gonna tell a lie and hurt you**（絕不說謊傷害你）
+
+### 3. 第二段主歌 (Verse 2)
+* **核心意涵**：暗示雙方相識已久，彼此心意相通。
+* **重點句型**：
+  * 雙方認識很長的時間，雖然對方心裡有感覺但害羞難以啟齒。
+  * 彼此心知肚明這場「愛情的遊戲」，並準備好共同參與。
 
 ---
 
-## 四、 補充備註（文化脈絡）
-* 此曲在網際網路文化中具有極高的知名度，常被用作「瑞克搖（Rickrolling）」迷因（Meme）的核心素材。
+## 四、 詞句特色
+* **強烈的排比與重複**：副歌部分大量重複否定句式（Never gonna...），透過強烈的節奏與絕對的語氣，強化了承諾的份量與洗腦的記憶點。
+* **正向積極的態度**：全曲充滿安全感與正面能量，旨在消除對方的疑慮與不安。
