@@ -1,40 +1,42 @@
-收到！以下是為您整理的「Rick Astley - Never Gonna Give You Up」歌詞知識筆記，內容採用結構化與重點明確的繁體中文呈現：
+收到！以下是根據您提供的目標素材（Rick Astley 經典歌曲《Never Gonna Give You Up》歌詞）所製作的結構化知識筆記：
 
 ---
 
 # 知識筆記：Rick Astley - Never Gonna Give You Up
 
-## 一、 基本資訊
-* **歌手/演出者**：Rick Astley（瑞克·艾斯里）
-* **作品名稱**：Never Gonna Give You Up (Official Video) (4K Remaster)
-* **作品性質**：經典流行音樂/歌詞文本
+## 一、 素材基本資訊
+* **標題：** Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)
+* **內容性質：** 流行音樂歌詞
+* **核心主題：** 承諾、忠誠、深情告白與追求愛人的決心
 
 ---
 
-## 二、 核心主旨與情感
-本曲主要表達對愛人的**堅定承諾**、**忠誠**以及**深情表白**。歌詞強調雙方對彼此心意的默契，並承諾給予全心全意的愛護與陪伴，絕不做出傷害、欺騙或背叛對方的行為。
+## 二、 核心意涵與情感分析
+本素材為 1980 年代經典流行金曲的歌詞，主要傳達了以下幾項情感重點：
+1. **堅定的承諾（Commitment）：** 表達對感情的全心投入，強調「絕不放棄、絕不辜負」對方。
+2. **坦誠與理解：** 主角渴望向心儀對象清楚表達心意，消除彼此之間的隔閡與害羞。
+3. **長期的情誼：** 雙方相識已久，彼此心意相通，準備好迎接這段關係的發展。
 
 ---
 
-## 三、 歌詞結構與段落分析
+## 三、 歌曲結構與關鍵詞彙
 
-### 1. 導言與心意表白（Verse 1）
-* **核心意涵**：雙方對愛並不陌生，彼此心知肚明。歌手表達了全心投入的意願，並強調這是一份獨一無二的情感，希望能讓對方完全理解自己的感受。
+### 1. 核心副歌（Chorus）—— 標誌性誓言
+整首歌曲最具辨識度的核心段落，包含了對愛人的六大保證：
+* **Never gonna give you up**（決不放棄你）
+* **Never gonna let you down**（決不讓你失望）
+* **Never gonna run around and desert you**（決不四處遊蕩而拋棄你）
+* **Never gonna make you cry**（決不讓你哭泣）
+* **Never gonna say goodbye**（決不說再見）
+* **Never gonna tell a lie and hurt you**（決不說謊傷害你）
 
-### 2. 核心副歌（Chorus）—— 永恒的承諾
-這是整首歌曲最具標誌性與辨識度的核心段落，密集使用了否定句式來強調承諾的絕對性：
-* **永不放棄**（Never gonna give you up）
-* **永不令人失望**（Never gonna let you down）
-* **永不四處遊蕩並拋棄你**（Never gonna run around and desert you）
-* **永不讓你哭泣**（Never gonna make you cry）
-* **永不说再見**（Never gonna say goodbye）
-* **永不說謊傷害你**（Never gonna tell a lie and hurt you）
-
-### 3. 情境推進與默契（Verse 2）
-* **核心意涵**：提到兩人相識已久，雖然對方心裡有感覺卻害羞不敢說出口，但彼此內心都清楚狀況，也準備好迎接這場「愛的遊戲」。
+### 2. 主歌段落（Verses）—— 情感推進
+* **背景建立：** 強調彼此對遊戲規則心知肚明（"You know the rules and so do I"）。
+* **心理描繪：** 點出對方內心渴望卻羞於表達的心情（"Your heart's been aching but you're too shy to say it"）。
+* **行動呼籲：** 主角主動出擊，希望對方能理解其真實感受。
 
 ---
 
-## 四、 文化意涵與備註
-* **網路迷因（Rickrolling）**：本曲在網路上被廣泛作為「瑞克搖（Rickrolling）」迷因的素材，具有極高的流行文化影響力。
-* **版本特色**：此素材為官方 4K 數位修復版本（4K Remaster）之歌詞內容。
+## 四、 補充備註（文化脈絡）
+* **網路迷因（Rickrolling）：** 此歌曲在網路上具有極高的文化影響力，常被作為「瑞克搖（Rickrolled）」惡作劇連結的主要素材。
+* **版本特色：** 官方推出的 4K 高畫質重製版（4K Remaster），大幅提升了觀看與聽覺體驗。
